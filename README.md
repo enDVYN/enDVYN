@@ -1,13 +1,16 @@
-# Hi, I'm Davyn
+# Hi, I'm Davyn 👋
 
 A second-year IT student at ITB, Indonesia. I like tech, business, and finance about equally, so I spend time on those :D
 
-**What I'm into**
-- Software, mostly Java and C so far
-- Databases
-- Finance, especially investing
-- Business and consulting
+📃 I'm currently learning:
 
-**Right now**
+![Web Dev](https://img.shields.io/badge/Web_Dev-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-Say hi on [LinkedIn](https://www.linkedin.com/in/achmad-davyn)
+⭐ Here are some projects that I'm working on:
+
+- _SECRET..._ (Release on 6th of January 2027!)
+
+📫 Where you can contact me:
+
+- [LinkedIn](https://www.linkedin.com/in/achmad-davyn)
+- [Instagram](https://www.instagram.com/achmdvyn)
